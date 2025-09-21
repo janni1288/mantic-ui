@@ -84,6 +84,7 @@ export * from './lib/components/input/numeric/numeric-input.component';
 export * from './lib/components/input/date/date-input.component';
 export * from './lib/components/input/file/file-input.component';
 export * from './lib/components/input/time/time-input.component';
+export * from './lib/components/input/timespan/timespan-input.component';
 export * from './lib/components/input/input-defaults.component';
 export * from './lib/components/label-dropdown/label-dropdown.component';
 export * from './lib/components/label-dropdown/label-dropdown-defaults.component';

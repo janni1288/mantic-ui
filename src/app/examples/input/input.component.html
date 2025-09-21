@@ -142,6 +142,20 @@
         <!--            <m-example-code [code]="timeDateTypeScriptCode" [languages]="['ts']" />-->
         <!--        </m-example>-->
     </m-tab>
+    <m-tab label="Timespan">
+        <m-example description="Bind to [value] to use a value of type Date | number | string | undefined" header="value">
+            <m-timespan-input [(value)]="timespanValue" />
+            <app-value [value]="timespanValue" />
+            <m-example-code [code]="timespanValueCode" />
+            <m-example-code [code]="timespanValueTypeScriptCode" [languages]="['ts']" />
+        </m-example>
+        <!--        <m-example description="Bind to [time] to use a value of type Time" header="time">-->
+        <!--            <m-time-input [(time)]="timeDate" />-->
+        <!--            <app-value [value]="timeDate" />-->
+        <!--            <m-example-code [code]="timeDateCode" />-->
+        <!--            <m-example-code [code]="timeDateTypeScriptCode" [languages]="['ts']" />-->
+        <!--        </m-example>-->
+    </m-tab>
     <m-tab label="Color">
         <m-example description="Bind to [value] to use a color value of type string | undefined" header="value">
             <m-input type="color" [(value)]="colorValue" />

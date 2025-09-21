@@ -32,6 +32,7 @@ export class InputExampleComponent {
     protected dateValue?: Date;
     protected dateDate = new Date();
     protected timeValue?: Date;
+    protected timespanValue?: string | number;
     protected timeDate = new Date();
     protected showDayValue = new Date();
     protected colorValue?: string;
@@ -116,6 +117,8 @@ export class InputExampleComponent {
     protected readonly dateDateTypeScriptCode = `protected value: Date = new Date();`;
     protected readonly timeValueCode = `<m-time-input [(value)]="value" />`;
     protected readonly timeValueTypeScriptCode = `protected value: Date | number | string | undefined;`;
+    protected readonly timespanValueCode = `<m-timespan-input [(value)]="value" />`;
+    protected readonly timespanValueTypeScriptCode = `protected value: Date | number | string | undefined;`;
     protected readonly colorValueCode = `<m-input type="color" [(value)]="value" />`;
     protected readonly colorValueTypeScriptCode = `protected value: string | undefined;`;
     protected readonly colorTextCode = `<m-input type="color" [(text)]="value" />`;
